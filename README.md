@@ -72,5 +72,5 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hsg001-95&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.onrender.com/graph?username=hsg001-95&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </div>
