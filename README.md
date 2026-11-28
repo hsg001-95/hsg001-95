@@ -71,6 +71,6 @@
   <img src="https://streak-stats.demolab.com?user=hsg001-95&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-div align="center">
-  <img src="https://ghchart.rshah.org/38bdf8/hsg001-95" alt="Hiyansh's GitHub Contribution Chart" width="100%" />
+<div align="center">
+  <img src="https://ghchart.rshah.org/hsg001-95" alt="Hiyansh's GitHub Contribution Chart" width="100%" />
 </div>
